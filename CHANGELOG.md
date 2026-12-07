@@ -1,5 +1,23 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/openssh/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([878bb76](https://github.com/rolehippie/openssh/commit/878bb76fab65428569fcdedda61b4e984f567b40))
+* automated release update [skip ci] ([4ec9b1f](https://github.com/rolehippie/openssh/commit/4ec9b1f8c7439cd1fc1a5141179488cf54f141e6))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#100](https://github.com/rolehippie/openssh/issues/100)) ([982c0c5](https://github.com/rolehippie/openssh/commit/982c0c5fb9d750d2b498ecf764e3f2a7020c25fc))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#99](https://github.com/rolehippie/openssh/issues/99)) ([5b4fb5e](https://github.com/rolehippie/openssh/commit/5b4fb5e8af338c5e5a85b281a3bb2d7acda0f3f1))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#95](https://github.com/rolehippie/openssh/issues/95)) ([1aee79f](https://github.com/rolehippie/openssh/commit/1aee79ff693bc0531542cca4ce48e11e99191e0d))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#97](https://github.com/rolehippie/openssh/issues/97)) ([fdc8c9b](https://github.com/rolehippie/openssh/commit/fdc8c9b0389627d4eb6a5930cee28b632d1f578f))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#93](https://github.com/rolehippie/openssh/issues/93)) ([9eb0615](https://github.com/rolehippie/openssh/commit/9eb06156fd185069be90c2b8a276c9a3f269720e))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#96](https://github.com/rolehippie/openssh/issues/96)) ([6c4b540](https://github.com/rolehippie/openssh/commit/6c4b5406c4ea7453026fc5f396e7af55c9ecc559))
+* **mise:** update dependency prek to v0.5.10 ([#90](https://github.com/rolehippie/openssh/issues/90)) ([cf724e1](https://github.com/rolehippie/openssh/commit/cf724e15670631ebe33e6f9b7a450e93a8eaa84e))
+* **mise:** update dependency prek to v0.5.12 ([#98](https://github.com/rolehippie/openssh/issues/98)) ([ce33b22](https://github.com/rolehippie/openssh/commit/ce33b223573eaca64a31b23af1b12ba44ea07a24))
+* **mise:** update dependency prek to v0.6.0 ([#101](https://github.com/rolehippie/openssh/issues/101)) ([96a72af](https://github.com/rolehippie/openssh/commit/96a72afc314647786d8512b44c0c75b81fb5c48d))
+* **mise:** update dependency prek to v0.6.1 ([#103](https://github.com/rolehippie/openssh/issues/103)) ([870bd71](https://github.com/rolehippie/openssh/commit/870bd71bb2364f1f7b89497ada67468f2302ef86))
+
 ## [5.0.0](https://github.com/rolehippie/openssh/compare/v4.8.0...v5.0.0) (2026-11-16)
 
 * automated release update [skip ci] ([ea0ccd0](https://github.com/rolehippie/openssh/commit/ea0ccd0fa61b775d1bacf7b426361cf268af883c))
